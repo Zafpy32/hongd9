@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#C9D0EA">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="HONG D 9">
+<title>HONG D 9</title>
+<link rel="icon" href="https://lh3.googleusercontent.com/d/1GSfiBvxQG82scuXWnzTZO-FhkZ55Ziwe=s512">
+<link rel="apple-touch-icon" href="https://lh3.googleusercontent.com/d/1GSfiBvxQG82scuXWnzTZO-FhkZ55Ziwe=s180">
+<link rel="manifest" href="manifest.webmanifest">
+<!-- © 2026 PONGPAN YANAFAN สงวนลิขสิทธิ์ -->
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#D5D8EE;font-family:system-ui,sans-serif;color:#3B2B47}
+#w{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px;font-size:16px;line-height:1.6}
+#w img{width:72px;height:72px;border-radius:18px}
+#w button{display:none;min-height:48px;padding:0 24px;border:none;border-radius:999px;background:#C8411F;color:#fff;font:600 16px system-ui,sans-serif}
+#w.slow button{display:block}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;opacity:0}
+iframe.on{opacity:1}
+</style>
+</head>
+<body>
+<div id="w"><img src="https://lh3.googleusercontent.com/d/1GSfiBvxQG82scuXWnzTZO-FhkZ55Ziwe=s180" alt=""><span id="m">กำลังเปิดแอป…</span><button onclick="location.reload()">ลองใหม่</button></div>
+<script>
+(function () {
+  var APP = 'https://script.google.com/macros/s/AKfycbwmz45BVEdXEOFTD6I-e70I2GOiO6C-zUkA2M0EnXhv7Bf-D1fJFRUVPZpNZji5DE8V3Q/exec';
+  var FROM = /^https:\/\/[a-z0-9-]+-script\.googleusercontent\.com$/, KEY = /^[A-Za-z0-9-]{16,100}$/;
+  var get = function () { try { var k = localStorage.getItem('hd9_k') || ''; return KEY.test(k) ? k : ''; } catch (e) { return ''; } };
+  addEventListener('message', function (e) {
+    if (!FROM.test(e.origin) || !e.data || e.data.hd9 !== 'key') return;
+    var k = String(e.data.k || '');
+    try { if (KEY.test(k)) localStorage.setItem('hd9_k', k); else if (!k) localStorage.removeItem('hd9_k'); } catch (x) {}
+  });
+  var f = document.createElement('iframe'), k = get();
+  f.title = 'HONG D 9';
+  f.setAttribute('allow', 'clipboard-write');
+  f.setAttribute('credentialless', ''); f.credentialless = true; // no Google account inside the app
+  f.onload = function () { f.className = 'on'; };
+  f.src = APP + (k ? '?k=' + encodeURIComponent(k) : '');
+  document.body.appendChild(f);
+  setTimeout(function () { if (f.className !== 'on') { document.getElementById('w').className = 'slow'; document.getElementById('m').textContent = 'เปิดช้ากว่าปกติ ตรวจอินเทอร์เน็ตแล้วลองใหม่'; } }, 15000);
+})();
+</script>
+</body>
+</html>
